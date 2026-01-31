@@ -155,7 +155,7 @@ if __name__ == "__main__":
         except Exception as err:
             print(f"Ocurrió otro error: {err}")
     
-        print("Simulacion de logs finalizada.")
+        print("Simulacion de logs finalizada con exito.")
 
     #uvicorn app:app --reload
         
