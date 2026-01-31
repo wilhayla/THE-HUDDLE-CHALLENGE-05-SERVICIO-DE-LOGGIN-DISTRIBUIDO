@@ -38,5 +38,5 @@ def get_db():
 '''la función get_db() devuelve la sesión de la base de datos (db) para que sea usada por la aplicación que la llamo (un endpoint). 
 Cuando la aplicación termina de usar la sesión, el flujo de ejecución regresa a la función generadora, 
 y el bloque finally se ejecuta para cerrar la sesión (db.close()), 
-garantizando que la conexión se libere correctamente. Probando Github Desktop'''
+garantizando que la conexión se libere correctamente.'''
 
